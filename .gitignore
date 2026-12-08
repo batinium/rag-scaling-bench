@@ -1,0 +1,8 @@
+*.npy
+*.pyc
+.DS_Store
+.env
+__pycache__/
+data/
+results/logs/
+results/smoke*.csv
